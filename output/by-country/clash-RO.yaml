@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
 - name: 🇷🇴 罗马尼亚 (Romania) 02 - xiaohe
   server: 46.28.67.55
   port: 443

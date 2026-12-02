@@ -5,25 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: tr.subscriptionservice.ir
+  server: 64.49.13.137
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  server: 107.181.155.208
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  server: tr1.pedramhost.ir
-  port: 57367
-  udp: true
-  type: vless
-  uuid: f3a4b1fe-3090-4c79-af4c-e6712ab1f83f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE
-    short-id: 9fddc2f52909d4d3
-  servername: play.google.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
