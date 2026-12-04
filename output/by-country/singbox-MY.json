@@ -4,12 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - xiaohe",
-      "server": "130.94.69.15",
-      "server_port": 7001,
-      "method": "aes-256-gcm",
-      "password": "RexnBgU7EV5ADxG"
+      "server": "my1.oh-node.com",
+      "server_port": 443,
+      "uuid": "1eb1ab2f-15d1-4a99-b824-fc329ac45640",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.setel.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PJjtKzpZHwxP7GD1fq_UkdWgHaW4IenVRcZuZEgMmmQ",
+          "short_id": "c9873452e00ba0bd"
+        }
+      }
     },
     {
       "type": "selector",

@@ -6,30 +6,6 @@
     {
       "type": "vless",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
-      "server": "194.110.247.29",
-      "server_port": 443,
-      "uuid": "ca416814-a49f-4994-8558-b0475df6b217",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.aviasales.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vpiV7ukvAQVCWcc5GDc9nhn0H1xedFeKmMXFEDChJiY",
-          "short_id": "0d7fa202"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe",
       "server": "188.225.44.208",
       "server_port": 443,
       "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
@@ -56,16 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
-        "🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
-        "🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
