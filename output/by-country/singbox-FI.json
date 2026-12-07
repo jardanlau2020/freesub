@@ -4,15 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - xiaohe",
-      "server": "fi.alderfield.apruxdomain.xyz",
-      "server_port": 443,
-      "password": "96c05d38-f509-4968-8970-4a11918983ec",
-      "tls": {
-        "enabled": true,
-        "server_name": "fi.alderfield.apruxdomain.xyz",
-        "insecure": false
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "45.144.234.157"
+        }
       }
     },
     {
@@ -58,17 +60,15 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇫🇮 芬兰 (Finland) 04 - xiaohe",
-      "server": "45.144.234.157",
-      "server_port": 14430,
-      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "45.144.234.157"
-        }
+      "server": "31.77.158.10",
+      "server_port": 5442,
+      "password": "e2deb670-12ed-400b-b962-a8d7bedc4c25",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi.stopurban.ru",
+        "insecure": false
       }
     },
     {

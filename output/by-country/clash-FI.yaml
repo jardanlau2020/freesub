@@ -5,13 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: fi.alderfield.apruxdomain.xyz
-  port: 443
+  server: 45.144.234.157
+  port: 14430
   udp: true
-  type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: fi.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
   server: storage-finland.peregrine-sub.net
   port: 25353
@@ -39,16 +42,13 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  server: 45.144.234.157
-  port: 14430
+  server: 31.77.158.10
+  port: 5442
   udp: true
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
+  type: hysteria2
+  password: e2deb670-12ed-400b-b962-a8d7bedc4c25
+  sni: fi.stopurban.ru
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
