@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
   server: 185.135.86.175
-  port: 9034
+  port: 9007
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: Yg4MbdXFQ9HFFVY6
+  password: kSPmvwdFzGMMW5pY
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   server: 185.135.86.175
   port: 9033
@@ -19,6 +19,19 @@ proxies:
   cipher: aes-256-cfb
   password: UTJA57ypk2XKQpnm
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+  server: 131.123.13.211
+  port: 443
+  udp: true
+  type: vless
+  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk
+    short-id: fd68f2d46eb72c06
+  servername: fi-sn.shelter-vpn.site
+  client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
   server: 195.123.213.28
   port: 443
   udp: true
@@ -31,31 +44,6 @@ proxies:
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  server: s3.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: s3.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
-  server: dl.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: dl.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,7 +53,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,6 +62,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
