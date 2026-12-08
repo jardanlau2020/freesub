@@ -5,18 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 109.238.94.140
+  server: 95.182.80.144
   port: 8443
   udp: true
   type: vless
-  uuid: 4fa0ca1b-0742-419d-8fd2-3f698e06b206
-  flow: xtls-rprx-vision
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
   tls: true
   reality-opts:
-    public-key: YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY
-    short-id: 05f4f85fdc6c1379
-  servername: w-mebel.pro
-  client-fingerprint: firefox
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+    short-id: 52c46bf7fdd3b5be
+  servername: www.speedtest.net
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
