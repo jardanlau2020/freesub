@@ -4,30 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: 144.31.172.152
-  port: 2083
+- name: 🇳🇴 挪威 (Norway) 01 - xiaohe
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
   udp: true
   type: vless
-  uuid: bfcdf13a-5696-43af-be33-97c4e4e4b8e5
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
   tls: true
-  servername: onecloudstream.com
+  servername: dgmhuqm87ko3p.cloudfront.net
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /vless-ws
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇳🇴 挪威 (Norway) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇳🇴 挪威 (Norway) 01 - xiaohe
 rules:
 - MATCH,PROXIES
