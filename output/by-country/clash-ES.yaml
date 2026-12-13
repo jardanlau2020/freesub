@@ -6,68 +6,61 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - xiaohe
   server: 5.188.181.201
-  port: 9040
+  port: 9030
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
+  password: GeregetR8cvQHzYr
 - name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
-  server: 5.188.181.201
-  port: 9027
+  server: 108.181.121.170
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
 - name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
-  server: 5.188.181.201
-  port: 9031
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: BwcAUZk8hUFAkDGN
-- name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
-  server: 194.87.23.13
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: F5nlhAUViBoxeX43
-- name: 🇪🇸 西班牙 (Spain) 05 - xiaohe
-  server: 5.188.181.201
-  port: 9005
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-- name: 🇪🇸 西班牙 (Spain) 06 - xiaohe
-  server: 5.188.181.201
-  port: 9011
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: 🇪🇸 西班牙 (Spain) 07 - xiaohe
   server: 5.188.181.201
   port: 9020
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: BNmAXXxAHYpTRdzu
+- name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
+  server: 5.188.181.201
+  port: 9011
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: 🇪🇸 西班牙 (Spain) 05 - xiaohe
+  server: 5.188.181.201
+  port: 9027
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+- name: 🇪🇸 西班牙 (Spain) 06 - xiaohe
+  server: 5.188.181.201
+  port: 9025
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: XPtzA9sCug3SPR4c
+- name: 🇪🇸 西班牙 (Spain) 07 - xiaohe
+  server: 5.188.181.201
+  port: 9003
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
 - name: 🇪🇸 西班牙 (Spain) 08 - xiaohe
-  server: leviko-es0761.shopingggg.ir
-  port: 443
+  server: 5.188.181.201
+  port: 9029
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  cipher: aes-256-cfb
+  password: dU3DSNS8wYPXzEKw
 - name: 🇪🇸 西班牙 (Spain) 09 - xiaohe
-  server: 108.181.121.178
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 10 - xiaohe
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -78,21 +71,34 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 10 - xiaohe
+  server: 5.188.181.201
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
 - name: 🇪🇸 西班牙 (Spain) 11 - xiaohe
-  server: 5.188.181.201
-  port: 9003
+  server: 46.28.71.247
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
+  type: vless
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇪🇸 西班牙 (Spain) 12 - xiaohe
-  server: 5.188.181.201
-  port: 9029
+  server: 108.181.121.178
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
 - name: 🇪🇸 西班牙 (Spain) 13 - xiaohe
   server: 185.230.53.103
   port: 443

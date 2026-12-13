@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe
-  server: 176.108.255.143
+- name: 🇦🇶 AQ 01 - xiaohe
+  server: 2.27.26.148
   port: 443
   udp: true
   type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: c46844ba-1ee9-4592-8a40-dd220390f597
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8
-    short-id: 105c8ced5e3ffd65
-  servername: by1.nfnpx.online
+    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
+    short-id: 90f9d05bf95cb335
+  servername: aq-1.global-cdn.org
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe
+  - 🇦🇶 AQ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe
+  - 🇦🇶 AQ 01 - xiaohe
 rules:
 - MATCH,PROXIES
