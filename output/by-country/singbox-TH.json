@@ -27,6 +27,20 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 03 - xiaohe",
+      "server": "web.ovpplay.com",
+      "server_port": 80,
+      "uuid": "4fa6dcd4-6060-491e-b7e4-b63f0f27870c",
+      "transport": {
+        "type": "ws",
+        "path": "/nopro3",
+        "headers": {
+          "Host": "d3ciygakk9ewrj.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 04 - xiaohe",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
       "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
@@ -36,18 +50,6 @@
         "headers": {
           "Host": "ds6fb3q8fg3nh.cloudfront.net"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 04 - xiaohe",
-      "server": "8.213.215.69",
-      "server_port": 53612,
-      "uuid": "7128f6c8-785b-4b6e-ea19-c54334e36341",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/111"
       }
     },
     {
